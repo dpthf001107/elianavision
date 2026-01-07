@@ -16,7 +16,7 @@ class MnistTest:
         # Fashion-MNIST 데이터셋 로드
         transform = transforms.Compose([
             transforms.ToTensor(),
-            transforms.Normalize((0.5,), (0.5,))  # 0~1 범위를 -1~1로 정규화하는 알고리즘즘
+            transforms.Normalize((0.5,), (0.5,))  # 0~1 범위를 -1~1로 정규화
         ])
         
         fashion_mnist_train = datasets.FashionMNIST(
